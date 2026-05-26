@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    background-color: #e8f5e9;
+    font-family: Poppins, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+/* Main form card */
+.container {
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.title {
+    color: #1b5e20;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Form inside */
+.form-box {
+    text-align: left;
+}
+
+label {
+    color: #1b5e20;
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 18px;
+    border: 2px solid #c8e6c9;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #f9fff9;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: #2e7d32;
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1b5e20;
+}
+
+

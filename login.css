@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    background-color: #e8f5e9;
+    font-family: Poppins, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.container {
+    background: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1b5e20;
+    font-weight: bold;
+}
+
+/* Toggle Buttons */
+.role-toggle {
+    display: flex;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #1b5e20;
+}
+
+.role-toggle button {
+    flex: 1;
+    padding: 12px 0;
+    border: none;
+    cursor: pointer;
+    background: #c8e6c9;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.role-toggle button.active {
+    background: #1b5e20;
+    color: white;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b5e20;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border: 2px solid #c8e6c9;
+    border-radius: 10px;
+    background: #f9fff9;
+    font-size: 15px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #1b5e20;
+}
+
+.register-text {
+    text-align: center;
+    margin-top: 12px;
+}

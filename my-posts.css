@@ -1,0 +1,72 @@
+body {
+    background: #e8f5e9;
+    font-family: Poppins, Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #1b5e20;
+}
+
+/* -- CROP CARD -- */
+.post-card {
+    display: flex;
+    background: white;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    align-items: center;
+}
+
+/* IMAGE */
+.crop-img {
+    width: 160px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+
+/* RIGHT TEXT */
+.post-details {
+    flex: 1;
+}
+
+.post-details h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.post-details p {
+    margin: 6px 0;
+    font-size: 17px;
+}
+
+.delete-btn {
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #c62828;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.delete-btn:hover {
+    background: #9e1e1e;
+}

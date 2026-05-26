@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background-color: #e8f5e9;
+    font-family: Poppins, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+/* Main box */
+.container {
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1b5e20;
+    font-weight: bold;
+}
+
+/* Role selector */
+.role-toggle {
+    display: flex;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #1b5e20;
+}
+
+.role-toggle button {
+    flex: 1;
+    padding: 12px 0;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #c8e6c9;
+}
+
+.role-toggle button.active {
+    background-color: #1b5e20;
+    color: white;
+}
+
+/* Form design */
+.reg-form {
+    text-align: left;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b5e20;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border: 2px solid #c8e6c9;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #f9fff9;
+}
+
+/* Register button */
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    background: #2e7d32;
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background: #1b5e20;
+}
+
+/* Login text */
+.login-text {
+    text-align: center;
+    margin-top: 14px;
+}

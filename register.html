@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Farmer Connect</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 class="title">🌾 Farmer Connect</h2>
+
+    <!-- ROLE SELECT BUTTONS -->
+    <div class="role-toggle">
+        <button id="farmerBtn" class="active" onclick="selectRole('farmer')">Farmer</button>
+        <button id="buyerBtn" onclick="selectRole('buyer')">Buyer</button>
+    </div>
+
+    <!-- WORKING BACKEND FORM -->
+    <form class="reg-form" action="register" method="post">
+
+        <label>Full Name</label>
+        <input name="name" type="text" placeholder="Enter full name" required>
+
+        <label>Email</label>
+        <input name="email" type="email" placeholder="Enter email" required>
+
+        <label>Phone Number</label>
+        <input name="phone" type="number" placeholder="Enter phone number" required>
+
+        <label>Address</label>
+        <input name="address" type="text" placeholder="Enter your address" required>
+
+        <label>Password</label>
+        <input name="password" type="password" placeholder="Create password" required>
+
+        <!-- Hidden ROLE sent to backend -->
+        <input type="hidden" id="role" name="role" value="farmer">
+
+        <button type="submit" class="register-btn">Register</button>
+
+    </form>
+
+    <p class="login-text">
+        Already have an account?
+        <a href="login.jsp">Login</a>
+    </p>
+
+</div>
+
+<!-- ROLE SELECTION SCRIPT -->
+<script>
+function selectRole(role) {
+    document.getElementById("farmerBtn").classList.remove("active");
+    document.getElementById("buyerBtn").classList.remove("active");
+
+    if (role === "farmer") {
+        document.getElementById("farmerBtn").classList.add("active");
+    } else {
+        document.getElementById("buyerBtn").classList.add("active");
+    }
+
+    // send selected role to servlet
+    document.getElementById("role").value = role;
+}
+</script>
+
+</body>
+</html>
